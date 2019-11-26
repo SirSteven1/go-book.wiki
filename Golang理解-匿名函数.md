@@ -247,3 +247,5 @@ func (mux *ServeMux) HandlerFunc(pattern string, handler func(ResponseWriter, *R
 ```
 
 上面代码将外部传入的函数handler()转为HandlerFunc类型,HandlerFunc类型实现了Handler的ServeHTTP方法,底层可以同时使用各种类型来实现Handler接口进行处理.
+
+> * 注意，本文参考[梧桐花落](https://www.cnblogs.com/vinsent/p/11222824.html)
